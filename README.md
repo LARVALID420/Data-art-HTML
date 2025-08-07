@@ -5,6 +5,7 @@ Stage 1 - HTML Structure
 Built the basic HTML skeleton with:-
 
 Header (logo + theme toggle)
+
 Navigation container for filters
 Timeline section for events
 Modal for popups
